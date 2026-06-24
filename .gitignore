@@ -1,0 +1,20 @@
+# hasil compile C
+*.exe
+*.o
+*.obj
+*.out
+
+# file temporary project
+tamp.txt
+tamp1.txt
+tampblok.txt
+tampst.txt
+tempsk.txt
+projek.txt
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
